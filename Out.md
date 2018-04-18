@@ -1,5 +1,5 @@
 Out prints to console.
 
-It is formatted like `out "string name"`
+It is formatted like `out "string text"`
 
-Currently, string variables do not work with `out`.
+If you are using a variable it is formatted like `out strname;`
