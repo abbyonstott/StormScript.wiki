@@ -1,0 +1,1 @@
+`str`: declares a string variable
