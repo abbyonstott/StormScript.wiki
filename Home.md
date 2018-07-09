@@ -10,4 +10,4 @@ linux:
 running a file:
 
 linux:
-'./stsprg.out'
+`./stsprg.out`
