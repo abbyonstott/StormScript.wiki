@@ -14,3 +14,4 @@ do{
 ```
 
 `end;`: `end;` is one of the parameters functions have. `end;` will end the function once it is run.
+`loop(n);`: This loops the scope n times.
